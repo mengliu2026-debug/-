@@ -1,0 +1,6 @@
+{
+  "name": "词海跃动 (LingoLeap)",
+  "description": "一款由 AI 驱动的词汇学习应用，通过互动测验和释义帮助用户掌握英语单词。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
